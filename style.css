@@ -1,29 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
 * {
     box-sizing: border-box;
 }
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+:root {
+    --champagne: #FBDFA2;
+    --chocolate: #442216;
+    --pink: #E9B9B0;
+    --sage: #C7CDA8;
+}
 
 body {
-    background-color: #F4EBDD;
-    color: #493326;
+    margin: 0;
+    background-color: var(--champagne);
+    color: var(--chocolate);
+    font-family: 'Cormorant Garamond', serif;
+}
+header {
+    background-color: var(--chocolate);
+    color: var(--champagne);
+    padding: 20px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    margin: 0;
     font-family: 'Cormorant Garamond', serif;
 }
 
 nav {
-    background-color: #493326;
-    padding: 15px;
+    display: flex;
+    gap: 30px;
 }
 
 nav a {
-    color: #F4EBDD;
+    color: var(--champagne);
     text-decoration: none;
-    margin-right: 20px;
+    font-size: 18px;
 }
 
-h1, h2, h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 600;
+nav a:hover {
+    color: var(--pink);
 }
+
+
+
+h1, h2, h3 {
+    font-family: 'Anton', sans-serif;
+    font-weight: normal;
+    text-transform: uppercase;
+    line-height: 0.95;
+}
+
 
 .gallery-grid {
     display: grid;
@@ -35,42 +67,6 @@ h1, h2, h3 {
     width: 100%;
     height: 220px;
     object-fit: cover;
-}
-#home {
-    padding: 60px 40px;
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-#home img {
-    width: 40%;
-    height: 300px;
-    object-fit: cover;
-}
-header {
-    background-color: #493326;
-    color: #F4EBDD;
-    padding: 25px 40px;
-}
-
-header h1 {
-    margin: 0 0 15px 0;
-}
-
-nav {
-    display: flex;
-    gap: 30px;
-}
-
-nav a {
-    color: #F4EBDD;
-    text-decoration: none;
-    font-size: 18px;
-}
-
-nav a:hover {
-    color: #C6A982;
 }
 #home {
     display: flex;
@@ -89,6 +85,7 @@ nav a:hover {
     height: 320px;
     object-fit: cover;
 }
+
 #home h2 {
     font-size: 42px;
     font-weight: 600;
@@ -96,8 +93,8 @@ nav a:hover {
 }
 .home-text a {
     display: inline-block;
-    background-color: #493326;
-    color: #F4EBDD;
+   background-color: var(--chocolate);
+color: var(--champagne);
     text-decoration: none;
     padding: 12px 24px;
     margin-top: 15px;
@@ -113,11 +110,6 @@ nav a:hover {
         padding: 30px 20px;
     }
 
-    #home img {
-        width: 100%;
-        height: 250px;
-    }
-
     #home h2 {
         font-size: 32px;
     }
@@ -127,21 +119,23 @@ nav a:hover {
         gap: 15px;
     }
 
-}header {
+header {
     padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
 }
+
 
 header h1 {
     font-size: 28px;
 }
 
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
 nav a {
-    margin-right: 0;
     font-size: 16px;
+}
+#home img {
+    width: 100%;
+    height: 250px;
+}
 }
